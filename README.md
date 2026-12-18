@@ -45,7 +45,7 @@ Current release: **0.1.5**. Free to use. Works on desktop and phone.
 2. Turn it on and start Adjustris.
 3. Use the on-screen buttons or the keyboard to play.
 
-This repository contains public product information and release downloads. The application source is not published here.
+This repository contains public product information and release downloads. The application source is not published here. The emulator inside it is [GameBoy-Online](https://github.com/taisel/GameBoy-Online) by Grant Galitz, used under the MIT licence.
 
 ## Related
 

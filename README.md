@@ -2,7 +2,7 @@
 
 The original Game Boy for the browser and a desktop widget for Windows, with a full handheld shell, a working power switch, on-device menus and sound.
 
-**[Download for Windows](https://github.com/mitchivin/game-boy/releases/latest) · [Open live demo](https://mitchivin.github.io/game-boy/)**
+**[Download for Windows](https://github.com/mitchivin/game-boy/releases/latest) · [Open live demo](https://mitchivin.github.io/game-boy/) · [Explore in DoodleDev](https://doodledev.app/builds/#game-boy)**
 
 Current release: **0.1.5**. Free to use. Works on desktop and phone.
 
